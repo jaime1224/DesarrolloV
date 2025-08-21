@@ -1,0 +1,282 @@
+/* custom-carousel.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f0f0f0;
+}
+
+/* Contenedor común para centrar y alinear */
+.contenedor-principal {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Carrusel ajustado al ancho de la tabla */
+.carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  aspect-ratio: 16 / 9; /* Alternativamente, puedes usar height: 500px */
+  background-color: #111;
+  border-radius: 10px;
+}
+
+.carousel-inner {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+  height: 100%;
+}
+
+.carousel-item {
+  flex: 0 0 100%;
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mask {
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-content {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  max-width: 1100px;
+  padding: 20px;
+  color: #fff;
+}
+
+.text-content {
+  flex: 1;
+}
+
+.text-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.text-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.text-content a {
+  background-color: #ff6f61;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.text-content a:hover {
+  background-color: #e85c4a;
+}
+
+.image-content {
+  flex: 1;
+  display: flex;
+}
+
+/* segunda seccion del index prueba 1 de junio 2025 */
+
+
+/* Estilos generales */
+.container.marketing {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 15px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Columnas de marketing */
+.container.marketing .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 60px;
+}
+
+.container.marketing .col-lg-4 {
+  flex: 0 0 30%;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container.marketing img.rounded-circle {
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  background-color: #ddd;
+  margin-bottom: 20px;
+}
+
+.container.marketing h2 {
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+.container.marketing p {
+  font-size: 16px;
+  color: #555;
+}
+
+.container.marketing .btn {
+  display: inline-block;
+  background-color: #6c757d;
+  color: white;
+  padding: 8px 14px;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.container.marketing .btn:hover {
+  background-color: #5a6268;
+}
+
+/* Featurettes */
+.featurette-divider {
+  border-top: 1px solid #ccc;
+  margin: 3rem 0;
+}
+
+.featurette {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.featurette .col-md-7, .featurette .col-md-5 {
+  flex: 1;
+  padding: 20px;
+}
+
+.featurette .featurette-image {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: auto;
+}
+
+.featurette-heading {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.featurette-heading .text-muted {
+  color: #6c757d;
+  font-weight: normal;
+}
+
+.lead {
+  font-size: 18px;
+  color: #444;
+}
+
+/* Orden para dispositivos pequeños */
+@media (max-width: 768px) {
+  .featurette {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .featurette .col-md-7, .featurette .col-md-5 {
+    width: 100%;
+  }
+
+  .container.marketing .col-lg-4 {
+    flex: 0 0 100%;
+    margin-bottom: 30px;
+  }
+}
+
+
+/*tabla responsive*/
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        width: 100%;
+        overflow-x: auto;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        min-width: 700px;
+        margin: 0 auto 30px auto;
+        background-color: #fff;
+        color: black;
+    }
+
+    caption {
+        font-size: 1.8em;
+        margin: 15px 0;
+        font-weight: bold;
+        text-align: center;
+        color: black;
+    }
+
+    th, td {
+        border: 1px solid #444;
+        padding: 10px;
+        text-align: center;
+        font-size: 0.95em;
+    }
+
+    th {
+        background-color: #e0e0e0;
+    }
+
+    tr:nth-child(even) td {
+        background-color: #f2f2f2;
+    }
+
+    h2 {
+        color: #f5f5f5;
+        font-weight: bold;
+        padding: 15px 10px 0 10px;
+    }
+
+/* Responsivo para móviles */
+@media (max-width: 768px) {
+    table {
+        font-size: 0.85em;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+    caption {
+        font-size: 1.3em;
+    }
+}

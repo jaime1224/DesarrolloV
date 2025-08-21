@@ -1,0 +1,23 @@
+{
+  "name": "lids",
+  "version": "1.0.0",
+  "description": "This repo is the result of loosely following the CMS Tutorial at CakePHP.org",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap": "^5.3.6"
+  },
+  "devDependencies": {
+    "sass": "^1.89.1",
+    "vite": "^6.3.5"
+  }
+}
